@@ -32,4 +32,4 @@ def khoi_tao_giao_dien():
             outputs=ket_qua
         )
 
-    return web_ban_nuoc
+    return web_ban_nuoc 
