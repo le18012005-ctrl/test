@@ -9,7 +9,7 @@ def khoi_tao_giao_dien():
 from backend import doc_menu_tu_readme, xu_ly_dat_hang
 
 # Đoạn CSS tùy chỉnh để làm đẹp thẻ món ăn, ẩn viền thừa và tạo hiệu ứng hover
-CUSTOM_CSS = """
+CUSTOM_CSS = 
 /* Tổng thể nền và font chữ */
 .gradio-container {
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
@@ -87,7 +87,7 @@ CUSTOM_CSS = """
 .order-btn:hover {
     opacity: 0.92 !important;
 }
-"""
+
 
 def khoi_tao_giao_dien():
     menu_data = doc_menu_tu_readme("README.md")
