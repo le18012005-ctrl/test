@@ -75,7 +75,7 @@ with gr.Blocks(theme=gr.themes.Soft()) as web_ban_nuoc:
     btn_dat.click(
         fn=xu_ly_dat_hang,
         inputs=[ten_khach, ghi_chu] + inputs_so_luong,
-        outputs=ket_qua
+        outputs=ket_qua 
     )
 
 if __name__ == "__main__":
